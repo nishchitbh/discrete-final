@@ -1,0 +1,9 @@
+### Conclusion
+
+**Mathematical result.** A fixed Latin square had pooled joint mutual information of 3.3219 bits; cycling all ten squares reduced it to -0.0000 bits under exact balance. The fixed square balances the marginal factors but encodes the digit in their combination. Cycling removes that pooled dependency, not necessarily the dependency within an epoch.
+
+**Empirical result.** Across 5 seed(s), the fixed Latin model achieved 64.96% and cycling achieved 96.11% balanced test accuracy. Their Latin-aligned versus Latin-shifted accuracies were 99.14% / 52.53% and 96.08% / 96.08%, respectively. The worst balanced color–texture group accuracy was 25.60% versus 88.00%. Counterfactual flip rates were 51.79% versus 1.64%. The results are consistent with reduced background dependence from cycling relative to a single Latin square.
+
+**Alternative explanations and controls.** Cycling and random differed by only +0.20 percentage points on the balanced test (within the descriptive ±1 pp margin). Cycling and factorial differed by only +0.24 percentage points on the balanced test (within the descriptive ±1 pp margin). Both cycling and factorial assignment remove the pooled dependency mathematically. If cycling does not outperform these baselines, there is no evidence here that cycling is preferable to simpler balancing.
+
+**Limitations.** Artificial backgrounds, one CNN, one writer-partition split, deterministic texture families and limited seeds restrict external validity. Sequential cycling may favor recent squares. Results are descriptive, not a formal significance test. Seed variation quantifies initialization and training-assignment sensitivity, not uncertainty over independent populations.

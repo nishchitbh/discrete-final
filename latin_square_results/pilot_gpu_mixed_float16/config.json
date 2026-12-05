@@ -1,0 +1,24 @@
+{
+  "profile": "pilot",
+  "size": 64,
+  "batch": 128,
+  "epochs": 10,
+  "seeds": [
+    42
+  ],
+  "train_per_class": 500,
+  "val_per_class": 100,
+  "test_per_class": 200,
+  "split_seed": 2026,
+  "strategies": [
+    "fixed",
+    "random",
+    "latin_fixed",
+    "latin_cycling",
+    "factorial"
+  ],
+  "tensorflow": "2.22.0",
+  "device": "/GPU:0",
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "precision": "mixed_float16"
+}

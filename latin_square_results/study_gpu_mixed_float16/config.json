@@ -1,0 +1,28 @@
+{
+  "profile": "study",
+  "size": 64,
+  "batch": 128,
+  "epochs": 20,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "train_per_class": 2000,
+  "val_per_class": 300,
+  "test_per_class": 500,
+  "split_seed": 2026,
+  "strategies": [
+    "fixed",
+    "random",
+    "latin_fixed",
+    "latin_cycling",
+    "factorial"
+  ],
+  "tensorflow": "2.22.0",
+  "device": "/GPU:0",
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "precision": "mixed_float16"
+}

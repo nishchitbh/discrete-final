@@ -1,0 +1,6 @@
+strategy,seed,counterfactual_flip,latin_swap_flip,latin_shift_shortcut_agreement,fixed_shift_shortcut_agreement
+fixed,42,1.0,0.0,0.1,1.0
+random,42,0.0425,0.0375,0.0055,0.0155
+latin_fixed,42,0.1045,0.095,0.0185,0.011
+latin_cycling,42,0.0415,0.0375,0.004,0.011
+factorial,42,0.053,0.056,0.006,0.0095
