@@ -1,0 +1,40 @@
+{
+  "version": "efficiency-v1",
+  "profile": "pilot",
+  "source_profile": "study",
+  "data_hash": "1e3358f6d124c6eeb485f155b93a03e6c32ae2232476f958e1e6b98af61b1f5a",
+  "size": 64,
+  "batch": 128,
+  "epochs": 10,
+  "budgets": [
+    2000,
+    500,
+    200,
+    100
+  ],
+  "seeds": [
+    42
+  ],
+  "modes": [
+    "rotating"
+  ],
+  "methods": [
+    "latin_cycling",
+    "factorial",
+    "random",
+    "shared_sparse"
+  ],
+  "target": {
+    "accuracy": 0.95,
+    "flip": 0.02,
+    "worst": 0.85
+  },
+  "streak": 2,
+  "precision": "mixed_float16",
+  "device": "/GPU:0",
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "tensorflow": "2.22.0",
+  "host": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+  "save_models": false,
+  "render_benchmark": true
+}

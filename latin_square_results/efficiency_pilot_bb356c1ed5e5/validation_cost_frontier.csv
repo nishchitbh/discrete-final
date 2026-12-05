@@ -1,0 +1,5 @@
+mode,strategy,all_seeds_success,budget,median_images,median_updates,median_train_seconds,median_total_seconds,median_originals,target_test_accuracy,target_test_flip,target_test_worst
+rotating,latin_cycling,True,500,45000.0,360.0,5.701357764999955,9.148179717000005,18483.0,0.8882,0.048,0.78
+rotating,factorial,True,2000,80000.0,628.0,8.473519498999963,10.00238745799993,20000.0,0.9256,0.0364,0.82
+rotating,random,True,2000,80000.0,628.0,8.471554792999996,9.995277928000007,20000.0,0.9312,0.0332,0.84
+rotating,shared_sparse,True,2000,80000.0,628.0,8.6157704929999,10.120008700999904,20000.0,0.937,0.0336,0.82
